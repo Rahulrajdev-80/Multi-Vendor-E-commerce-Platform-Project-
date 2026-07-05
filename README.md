@@ -487,7 +487,7 @@ Failed orders cannot be shipped or delivered.
 
 # 👨‍💻 Author
 
-**Rakesh Reddy**
+RAHUL RAJ K
 
 **Backend:** FastAPI, PostgreSQL, SQLAlchemy
 
